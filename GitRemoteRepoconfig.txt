@@ -1,0 +1,59 @@
+Cloning Git Repo:
+
+git clone <from remote example repo: https or ssh>
+on local:
+cd example
+git status
+git branch
+   result:*main
+touch file.txt
+touch add .
+touch commit -m "msg"
+
+make sure ur public key should be added in the vcs(github,gitlab,bitbucket)
+    ssh-keygen
+    cat ~/.ssh/id_rsa.pub
+    add ssh .pub key to vcs and then push from local repo to remo repo
+    git config --global user.name "name"
+    git config --global user.email "email"
+    git remote -v
+    push -u origin main
+===============================================
+Moving git local repo to Git Remote repo:
+===========================================
+1. Create a repository in Github without initial commit.(ex: proj)
+2. Create a repo in your local dir with the same name as remote repo 
+      $ mkdir proj
+
+3. Initiate repo
+     $ git init
+
+4. changing branch name based on the version control system if its githut change branch to main
+    $ git branch -M main
+5. Create a file
+    $ touch Dockerfile
+6. moving file into staging area
+    $ git add <filename>
+7. moving file into git local repo
+    $ git commit -m "msg"
+8. Git status to chek if any untracked file to staging area
+
+9.Before pushing we need to create repository with any commit in the remote repo (dont select readme.md)
+
+10. Pushing local repo to remote repo
+     $ git remote add origin < remote repo url: https://github.com/Amuhari/ecommerceproj.git>
+Here point we need to note is 
+by default in local repo 
+Master branch will be created we need to rename to main as per remote repo login screen. 
+
+10.  Check ur local repo set the correct remote repo url:
+    $ git remote -v
+11. Push local repo to remote repo 
+   git push -u origin main
+
+
+
+
+
+
+

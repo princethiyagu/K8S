@@ -1,0 +1,117 @@
+Git Topics:
+
+Local Repo Creation
+Git remote repo and clone
+pull remote repo url
+Pushing changes from local repo to Remote Repo
+Create MR or PR (Merge Request or Pull Request)
+
+Creating branch in local and pushing them to remote:
+===========================================
+1. Create a local branch
+    $ git checkout -b featurebranch
+This creates and switches to a new branch called new-feature.
+
+2. Make your changes, add and commit
+       $ git add .
+       $ git commit -m "Add new feature branch"
+3. Push the branch to remote
+      $ git push -u origin new-feature
+
+    origin is the name of the remote repo.
+    feature brach is your local branch name.
+   -u sets the upstream branch, so future git push/pull will know which remote branch to use.
+4. Verify it
+     $ git branch -r
+
+After created feature branch from local pushing it from local featurebranch to remote feature branch. and then create a Merge Request to merge ur changes from feature to main or master branch.
+
+ Creating local Repo and pushing to master:
+====================================
+
+>> git -M branch master
+   “Rename the current branch to master.
+
+    git checkout -b branchname (create and  checkout to the branch)
+
+    git switch -c branchname (git newer version)
+   git remote add origin <remoteurl>
+   git push -u origin master
+
+https://github.com/settings/tokens
+ssh -T git@github.com
+==================================
+Git branching strategy:
+git checkout brname
+git checkout -b brname
+git branch -d bname (delete branch)
+
+-------------------------------
+git stash 
+git stash pop
+git stash list
+
+git diff Dev feature = "What’s in feature that is not in Dev?"
+Reverse it with git diff feature Dev to see the opposite changes
+
+
+=============================================================================================================
+
+
+git clone <from remote example repo: https or ssh>
+on local:
+cd example
+git status
+git branch
+   result:*main
+touch file.txt
+touch add .
+touch commit -m "msg"
+push -u origin main
+
+git clone <from remote example repo: https or ssh>
+on local:
+cd examplerepo
+git status
+git branch
+   result:*main
+touch file.txt
+touch add .
+touch commit -m "msg"
+git status
+git log
+push -u origin main
+
+
+ssh-keygen
+juste do enter till cmd finished
+cat ~/.ssh/id_rsa.pub
+
+
+make sure ur public key should be added in the vcs(github,gitlab,bitbucket)
+    ssh-keygen
+    cat ~/.ssh/id_rsa.pub
+    add ssh .pub key to vcs and then push from local repo to remo repo
+    git config --global user.name "name"
+    git config --global user.email "email"
+    git remote -v
+    push -u origin main
+
+
+
+Scenario 1
+
+One new branch Next  - git checkout -b "next"
+added one file in "Next" - Nano oneplus.hmtl
+git add
+git commit
+git push -u origin next 
+
+
+remot
+
+
+
+sudo apt-get install open-vm-tools
+
+
